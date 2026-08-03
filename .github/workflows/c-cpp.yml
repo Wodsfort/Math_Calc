@@ -13,9 +13,11 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+    - name: cmake .
+       run: cmake .
     # - name: configure
     #   run: ./configure
-    - name: make
+    - name: make 
       run: make
     - name: make check
       run: make check
