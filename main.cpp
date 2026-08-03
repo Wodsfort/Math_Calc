@@ -4,10 +4,10 @@
 int main(int argc, char *argv[]) {
     QApplication a(argc, argv);
 
-    MainWindow w;
-    w.setWindowTitle("Formulas: Geometry and Algebra");
-    w.resize(450, 400);
-    w.show();
+    MainWindow window;
+    window.setWindowTitle("Formulas: Geometry and Algebra");
+    window.resize(450, 400);
+    window.show();
 
     return a.exec();
 }
