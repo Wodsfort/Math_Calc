@@ -13,6 +13,8 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+    - name: qt
+      run: sudo apt-get install qtbase6-dev qtdeclarative6-dev
     - name: cmake .
       run: cmake .
     # - name: configure
